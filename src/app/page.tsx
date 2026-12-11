@@ -21,7 +21,7 @@ const platformAreas = [
     icon: Smartphone,
     title: "Device management",
     description:
-      "A central place to shape how organization-owned Android devices are prepared, assigned, and managed.",
+      "A product area focused on organizational Android device administration. Contact us to confirm current availability.",
     href: "/features#device-management",
   },
   {
@@ -29,7 +29,7 @@ const platformAreas = [
     icon: Blocks,
     title: "Application management",
     description:
-      "A considered foundation for organizing work apps and the experiences available on managed devices.",
+      "An area for application management in Android environments. Contact us to confirm current availability.",
     href: "/features#application-management",
   },
   {
@@ -37,7 +37,7 @@ const platformAreas = [
     icon: ShieldCheck,
     title: "Security & compliance",
     description:
-      "A roadmap for bringing device settings and security requirements into one manageable view.",
+      "An area focused on security and compliance workflows. Contact us to confirm current scope.",
     href: "/features#security-compliance",
   },
   {
@@ -45,7 +45,7 @@ const platformAreas = [
     icon: BellRing,
     title: "Enterprise notifications",
     description:
-      "A planned way to share timely operational information with the people responsible for devices.",
+      "An area for operational communication with device administrators. Contact us to confirm current availability.",
     href: "/features#notifications",
   },
 ];
@@ -55,19 +55,19 @@ const reasons = [
     icon: Fingerprint,
     title: "Designed around Android",
     description:
-      "A focused product direction for organizations that manage Android devices at work.",
+      "A focused platform for organizations managing Android devices.",
   },
   {
     icon: Blocks,
     title: "One clear direction",
     description:
-      "Device, app, and policy management are being shaped as connected parts of one platform.",
+      "Device, application, and security are the product areas at the heart of OmniMDM.",
   },
   {
     icon: LockKeyhole,
     title: "Built with care",
     description:
-      "A deliberate approach to clarity, security, and the practical needs of IT teams.",
+      "A product approach centered on clarity and the practical needs of IT teams.",
   },
 ];
 
@@ -125,7 +125,7 @@ function DashboardPreview() {
               <h2>Fleet overview</h2>
               <p>Illustrative management workspace</p>
             </div>
-            <span className="preview-chip">In Development</span>
+            <span className="preview-chip">Concept preview</span>
           </div>
           <div className="dashboard-cards">
             <div className="dashboard-card">
@@ -147,23 +147,23 @@ function DashboardPreview() {
           </div>
           <div className="dashboard-list">
             <div className="dashboard-list-header">
-              <span>PLANNED WORKSPACE AREAS</span>
-              <span>STATUS</span>
+              <span>ILLUSTRATIVE AREAS</span>
+              <span>AVAILABILITY</span>
             </div>
             <div className="dashboard-list-row">
               <span className="device-dot"><Smartphone size={13} /></span>
               <span>Device controls</span>
-              <span className="row-status">In Development</span>
+              <span className="row-status">Confirm</span>
             </div>
             <div className="dashboard-list-row">
               <span className="device-dot device-dot-purple"><Blocks size={13} /></span>
               <span>App management</span>
-              <span className="row-status">In Development</span>
+              <span className="row-status">Confirm</span>
             </div>
             <div className="dashboard-list-row">
               <span className="device-dot device-dot-green"><ShieldCheck size={13} /></span>
               <span>Security policies</span>
-              <span className="row-status">In Development</span>
+              <span className="row-status">Confirm</span>
             </div>
           </div>
         </div>
@@ -215,13 +215,13 @@ export default function Home() {
         <div className="container hero-layout">
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow-dot" /> ANDROID DEVICE MANAGEMENT</div>
-            <h1>Complete Control.<br /><span>Smarter Device</span><br />Management.</h1>
+            <h1>Android Device<br /><span>Management,</span><br />with clarity.</h1>
             <p className="hero-description">
-              Manage, secure, and monitor Android devices through one
-              centralized management platform.
+              Discover OmniMDM, a focused Android device management platform.
+              Contact us to confirm which capabilities are currently available.
             </p>
             <p className="hero-disclaimer">
-              OmniMDM is in development. Explore the product direction.
+              Product availability should be confirmed with our team.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/features">
@@ -233,7 +233,7 @@ export default function Home() {
             </div>
             <div className="hero-note">
               <span className="hero-note-rule" />
-              <span>One platform. A clearer view of your fleet.</span>
+              <span>A focused approach to Android device management.</span>
             </div>
           </div>
           <DashboardPreview />
@@ -249,8 +249,8 @@ export default function Home() {
         <div className="container">
           <SectionHeading
             eyebrow="THE PLATFORM"
-            title={<>A more intentional way<br />to manage devices.</>}
-            description="OmniMDM is being developed as a centralized platform for Android device operations. The capabilities below describe the product direction—not features currently available."
+            title={<>A focused approach<br />to device management.</>}
+            description="The areas below describe OmniMDM’s product focus. Contact us to confirm which specific capabilities are currently implemented and available."
             align="center"
           />
           <div className="platform-grid">
@@ -281,9 +281,9 @@ export default function Home() {
             <div className="eyebrow"><span className="eyebrow-dot" /> WHY OMNIMDM</div>
             <h2>Purpose-built for<br />the work behind<br /><span>every device.</span></h2>
             <p>
-              Managing a fleet should feel more considered than a collection
-              of disconnected tasks. OmniMDM is being shaped around a clear,
-              practical experience for the teams who keep devices ready for work.
+              OmniMDM focuses on the needs of organizations managing Android
+              devices. Contact our team for current, verified details about
+              the platform and its availability.
             </p>
             <Link className="text-link" href="/about">
               Get to know OmniMDM <ArrowRight size={16} />
@@ -317,9 +317,9 @@ export default function Home() {
             <div className="eyebrow"><span className="eyebrow-dot" /> ABOUT OMNIMDM</div>
             <h2>Technology should<br />make operations feel <span>simpler.</span></h2>
             <p>
-              OmniMDM is an Android Enterprise device management platform in
-              development. Our focus is a straightforward, connected way for
-              organizations to approach the management of their work devices.
+              OmniMDM is an Android device management platform. We aim to
+              communicate product scope and availability clearly, without
+              overstating what is currently available.
             </p>
             <Link className="text-link" href="/about">
               More about us <ArrowRight size={16} />
@@ -340,8 +340,8 @@ export default function Home() {
             <div className="eyebrow"><span className="eyebrow-dot" /> START A CONVERSATION</div>
             <h2>Let’s talk about<br />what comes <span>next.</span></h2>
             <p>
-              Interested in following OmniMDM as the platform takes shape?
-              Visit our contact page for current inquiry information.
+              Have a question about OmniMDM? Send us a message or email
+              contact@omnimdm.store.
             </p>
           </div>
           <Link className="button button-primary contact-button" href="/contact">

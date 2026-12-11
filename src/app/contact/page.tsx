@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { ArrowRight, MessageSquareText } from "lucide-react";
+import { ArrowRight, Mail, MessageSquareText } from "lucide-react";
 import Link from "next/link";
+import { ContactForm } from "@/components/contact-form";
 
 export const metadata: Metadata = {
   title: "Contact OmniMDM",
@@ -22,7 +23,8 @@ export default function ContactPage() {
           <div className="eyebrow"><span className="eyebrow-dot" /> CONTACT</div>
           <h1>Let’s start a<br /><span>conversation.</span></h1>
           <p>
-            We welcome interest in the OmniMDM platform and its development.
+            Questions about OmniMDM? Send us a message or email our team
+            directly.
           </p>
         </div>
       </section>
@@ -30,32 +32,34 @@ export default function ContactPage() {
         <div className="container contact-details-grid">
           <div className="contact-details-copy">
             <span className="contact-details-icon"><MessageSquareText size={22} /></span>
-            <h2>We’re preparing our<br />public contact channel.</h2>
+            <h2>Get in touch with<br />the OmniMDM team.</h2>
             <p>
-              A public email address or inquiry form has not been configured
-              for this website yet. We don’t want to publish contact details
-              that have not been verified.
+              Use the form to send an inquiry. For the latest verified
+              information about product capabilities and availability, please
+              contact us directly.
             </p>
+            <a className="contact-email" href="mailto:contact@omnimdm.store">
+              <Mail size={17} />
+              contact@omnimdm.store
+            </a>
             <p className="contact-details-note">
-              Please check back for updated inquiry information.
+              When configured, the form sends messages through Resend. See our{" "}
+              <Link href="/privacy">Privacy Policy</Link> for details.
             </p>
           </div>
-          <aside className="contact-info-card">
-            <div className="contact-info-top">
-              <span className="contact-info-label">OMNIMDM</span>
-              <span className="contact-info-status"><span /> In Development</span>
+          <div className="contact-form-card">
+            <div className="contact-form-heading">
+              <span className="contact-form-kicker">CONTACT FORM</span>
+              <h2>Send us a message</h2>
+              <p>All fields are required.</p>
             </div>
-            <div className="contact-info-divider" />
-            <p>Android Enterprise<br />device management</p>
-            <Link className="text-link" href="/features">
-              Explore the platform <ArrowRight size={16} />
-            </Link>
-          </aside>
+            <ContactForm />
+          </div>
         </div>
       </section>
       <section className="section contact-related-section">
         <div className="container contact-related">
-          <span>Want to learn more while we prepare our contact channel?</span>
+          <span>Learn more about OmniMDM and its product areas.</span>
           <Link href="/about">About OmniMDM <ArrowRight size={15} /></Link>
         </div>
       </section>

@@ -22,9 +22,9 @@ export default function AboutPage() {
           <div className="eyebrow"><span className="eyebrow-dot" /> ABOUT OMNIMDM</div>
           <h1>Built for a more<br /><span>thoughtful way forward.</span></h1>
           <p>
-            OmniMDM is an Android Enterprise mobile device management platform
-            in development, with a focus on bringing clarity to the work of
-            managing organization-owned devices.
+            OmniMDM is an Android device management platform focused on
+            helping organizations understand and manage their device
+            operations.
           </p>
         </div>
       </section>
@@ -41,15 +41,15 @@ export default function AboutPage() {
               connected, and considered.
             </p>
             <p>
-              That belief informs the direction of OmniMDM. We are developing a
-              platform for Android device administration that brings planned
-              workflows for devices, apps, security, and communication into one
-              coherent experience.
+              OmniMDM brings together product areas for Android devices,
+              applications, security, and communication. The current
+              implementation and availability of capabilities may differ by
+              area; contact us for verified product details.
             </p>
             <p>
-              OmniMDM is a product in development. We do not represent the
-              capabilities described on this website as live, and we do not
-              claim affiliations, certifications, or customer results.
+              We aim to describe product scope carefully. This website does
+              not claim certifications, partnerships, customer results, or
+              compliance outcomes.
             </p>
           </div>
         </div>
@@ -69,12 +69,12 @@ export default function AboutPage() {
             <article className="principle-card">
               <span className="principle-icon"><Layers3 size={21} /></span>
               <h3>Connected thinking</h3>
-              <p>Shape device, app, and policy workflows as parts of a complete picture.</p>
+              <p>Consider device, application, and security needs as related product areas.</p>
             </article>
             <article className="principle-card">
               <span className="principle-icon"><MoveUpRight size={21} /></span>
               <h3>Practical progress</h3>
-              <p>Develop with real operational needs in mind, without overpromising.</p>
+              <p>Communicate product scope and availability without overpromising.</p>
             </article>
           </div>
         </div>

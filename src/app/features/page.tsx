@@ -28,56 +28,36 @@ const features = [
     number: "01",
     icon: Smartphone,
     title: "Device management",
-    summary: "A connected view of the devices your organization relies on.",
+    summary: "Android device administration for organizations.",
     description:
-      "OmniMDM is being designed to bring the everyday work of Android device administration into a clear, centralized experience. Planned workflows include organizing managed devices and understanding their management state.",
-    bullets: [
-      "Central device inventory",
-      "Device assignment and organization",
-      "At-a-glance management status",
-    ],
+      "This is a product area on the OmniMDM platform. Contact us to confirm which device-management capabilities are currently implemented and available.",
   },
   {
     id: "application-management",
     number: "02",
     icon: Blocks,
     title: "Application management",
-    summary: "A more considered way to organize work apps.",
+    summary: "Application management for managed Android environments.",
     description:
-      "The platform direction includes tools for structuring application availability across managed devices. These workflows are still in development and are not currently available.",
-    bullets: [
-      "App catalog organization",
-      "Application assignment workflows",
-      "Clear visibility into intended app availability",
-    ],
+      "This is a product area on the OmniMDM platform. Contact us to confirm which application-management capabilities are currently implemented and available.",
   },
   {
     id: "security-compliance",
     number: "03",
     icon: LockKeyhole,
     title: "Security & compliance",
-    summary: "Make device expectations easier to understand.",
+    summary: "Security and compliance for managed Android environments.",
     description:
-      "OmniMDM plans to give administrators a practical place to define and review device settings. No security certifications or compliance outcomes are claimed by this website.",
-    bullets: [
-      "Policy organization",
-      "Security setting visibility",
-      "Compliance-oriented administration workflows",
-    ],
+      "This is a product area on the OmniMDM platform. Contact us to confirm its current scope and availability. No security certifications or compliance outcomes are claimed by this website.",
   },
   {
     id: "notifications",
     number: "04",
     icon: BellRing,
     title: "Enterprise notifications",
-    summary: "Keep operational communication in view.",
+    summary: "Operational communication for device administrators.",
     description:
-      "Enterprise notifications are part of the planned product direction. The details and availability of this capability are still being developed.",
-    bullets: [
-      "Centralized operational notices",
-      "Administrator-facing updates",
-      "A clear record of relevant messages",
-    ],
+      "This is a product area on the OmniMDM platform. Contact us to confirm which notification capabilities are currently implemented and available.",
   },
 ];
 
@@ -89,15 +69,15 @@ export default function FeaturesPage() {
           <div className="eyebrow"><span className="eyebrow-dot" /> PLATFORM</div>
           <h1>One platform.<br /><span>A clearer direction.</span></h1>
           <p>
-            OmniMDM is being built around the needs of Android device
-            administration. The following capabilities are planned and are
-            currently <strong>In Development</strong>.
+            OmniMDM focuses on Android device administration. The areas below
+            describe product categories; contact us to confirm the current
+            scope and availability of each capability.
           </p>
           <div className="page-hero-actions">
             <Link className="button button-primary" href="/contact">
               Contact Us <ArrowRight size={17} />
             </Link>
-            <span className="page-hero-aside">No features listed here are represented as currently available.</span>
+            <span className="page-hero-aside">Availability should be confirmed before relying on a specific capability.</span>
           </div>
         </div>
       </section>
@@ -106,7 +86,7 @@ export default function FeaturesPage() {
           <SectionHeading
             eyebrow="PRODUCT AREAS"
             title="Designed around the work that matters."
-            description="A focused set of product areas, with availability stated clearly."
+            description="These product areas are not a guarantee that every capability is currently available."
           />
           <div className="feature-list">
             {features.map((feature) => {
@@ -126,11 +106,9 @@ export default function FeaturesPage() {
                       <StatusBadge />
                     </div>
                     <p className="feature-description">{feature.description}</p>
-                    <ul className="feature-bullets">
-                      {feature.bullets.map((bullet) => (
-                        <li key={bullet}><span />{bullet}</li>
-                      ))}
-                    </ul>
+                    <p className="feature-availability-note">
+                      Availability: confirm with OmniMDM
+                    </p>
                   </div>
                 </article>
               );

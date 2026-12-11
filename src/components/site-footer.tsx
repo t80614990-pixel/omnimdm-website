@@ -19,8 +19,7 @@ export function SiteFooter() {
               <BrandMark />
               <span className="brand-wordmark">OMNI<span>MDM</span></span>
             </Link>
-            <p>Android device management,<br />with a clearer point of view.</p>
-            <span className="footer-status"><span /> Platform in development</span>
+            <p>Android device management<br />for organizations.</p>
           </div>
           <div className="footer-links-column">
             <span className="footer-label">EXPLORE</span>
@@ -30,16 +29,20 @@ export function SiteFooter() {
           </div>
           <div className="footer-links-column footer-contact-column">
             <span className="footer-label">GET IN TOUCH</span>
-            <p>For current inquiry information, visit the OmniMDM contact page.</p>
+            <p>For questions and product inquiries, email our team.</p>
+            <a className="footer-contact-link" href="mailto:contact@omnimdm.store">
+              contact@omnimdm.store
+            </a>
             <Link className="footer-contact-link" href="/contact">
-              Contact OmniMDM <ArrowUpRight size={14} />
+              Contact form <ArrowUpRight size={14} />
             </Link>
           </div>
         </div>
         <div className="footer-bottom">
           <span>© 2026 OmniMDM. All rights reserved.</span>
-          <span className="footer-bottom-note">An independent Android device management platform.</span>
+          <span className="footer-bottom-note">Android device management.</span>
           <Link href="/privacy">Privacy</Link>
+          <Link href="/terms">Terms</Link>
         </div>
       </div>
     </footer>

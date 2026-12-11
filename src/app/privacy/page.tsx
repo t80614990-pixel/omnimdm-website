@@ -20,22 +20,35 @@ export default function PrivacyPage() {
         <h1>Privacy <span>policy.</span></h1>
         <p className="legal-intro">
           Effective 11 December 2026. This policy covers the OmniMDM public
-          information website only. It does not cover the separate MDM product
-          or any services that may be offered in the future.
+          website and its contact form only. It does not cover any separate
+          MDM product or service.
         </p>
         <div className="legal-content">
           <section>
-            <h2>Information you provide</h2>
+            <h2>Information you send through the contact form</h2>
             <p>
-              This website currently has no account registration, newsletter
-              subscription, or contact submission form. It does not ask you
-              to submit personal information through its pages. If you contact
-              OmniMDM through a separate channel in the future, the information
-              handling for that channel will be described separately.
+              If you use the form, we receive the name, email address, subject,
+              and message you provide. When contact delivery is configured,
+              the form sends this information to Resend for delivery to
+              contact@omnimdm.store. Your email address is included as the
+              reply-to address so we can respond. If delivery is not
+              configured, the form will display an error and will not send
+              your message. Please do not send passwords, payment details, or
+              other sensitive information through the form.
             </p>
           </section>
           <section>
-            <h2>Information processed to operate the website</h2>
+            <h2>How form information is used and retained</h2>
+            <p>
+              When sent, form information is used to respond to your inquiry
+              and is processed by Resend to deliver your message. This website
+              does not store form submissions in its own database. Resend and
+              the recipient&apos;s email provider may retain messages or delivery
+              records under their own terms and retention practices.
+            </p>
+          </section>
+          <section>
+            <h2>Technical information</h2>
             <p>
               The hosting provider may process technical request information,
               such as IP address, request time, requested page, and browser
@@ -45,41 +58,31 @@ export default function PrivacyPage() {
             </p>
           </section>
           <section>
-            <h2>How information is used</h2>
-            <p>
-              Technical information processed by the hosting environment may
-              be used to serve pages, maintain availability, investigate
-              errors, and address abuse or security incidents. The website
-              does not currently use submitted profile information for
-              marketing or automated decision-making.
-            </p>
-          </section>
-          <section>
             <h2>Cookies and similar technologies</h2>
             <p>
               No analytics, advertising, or marketing cookie tools have been
               intentionally added to this website. The hosting or delivery
               provider may use strictly technical mechanisms to operate its
-              service; those depend on the final deployment configuration.
+              service; those depend on the deployment configuration.
             </p>
           </section>
           <section>
-            <h2>Service providers and international processing</h2>
+            <h2>Service providers</h2>
             <p>
-              The hosting or delivery service may process technical request
-              information on infrastructure located in the regions it
-              operates. The service, applicable contractual terms, and
-              processing locations should be confirmed against the production
-              hosting setup.
+              The website uses hosting and email-delivery providers to operate
+              the site and deliver contact messages. Those providers may
+              process information in the regions where they operate and under
+              their own privacy terms.
             </p>
           </section>
           <section>
             <h2>Retention and security</h2>
             <p>
-              Retention periods and security controls for technical logs are
-              determined by the hosting configuration and provider. OmniMDM
-              does not set or represent a specific log-retention period in
-              this policy.
+              Contact messages are retained in the recipient&apos;s email system
+              according to its retention practices. Retention periods and
+              security controls for technical logs are determined by the
+              hosting configuration and provider. Do not use the contact form
+              to transmit information that requires a protected channel.
             </p>
           </section>
           <section>
@@ -88,9 +91,8 @@ export default function PrivacyPage() {
               Depending on your location and applicable law, you may have
               rights to request access to, correction of, or deletion of
               personal information, or to object to or restrict certain
-              processing. A verified privacy contact has not yet been
-              published; one should be provided before collecting personal
-              information directly through this website.
+              processing. To make a privacy request about information sent
+              through this website, email contact@omnimdm.store.
             </p>
           </section>
           <section>
@@ -104,10 +106,8 @@ export default function PrivacyPage() {
           <section>
             <h2>Privacy contact</h2>
             <p>
-              A public privacy contact channel has not yet been configured.
-              The responsible organization and verified privacy contact
-              details should be published here before the website is used to
-              collect personal information.
+              Questions or requests about this policy can be sent to{" "}
+              <a href="mailto:contact@omnimdm.store">contact@omnimdm.store</a>.
             </p>
           </section>
         </div>
